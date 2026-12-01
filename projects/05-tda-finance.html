@@ -35,7 +35,7 @@
     <div class="badges reveal" style="margin-top: 28px;">
       <span class="badge">05 / 05</span>
       <span class="badge domain">Applied topology · Finance</span>
-      <span class="badge status-in-progress">Study 2 running</span>
+      <span class="badge status-done">Completed</span>
     </div>
     <h1 class="reveal"><span class="grad">TDA on financial time series</span><br /><span class="grad">Regime change detection</span></h1>
     <p class="tagline reveal">Does the shape of a window of daily returns, measured with persistent homology, tell market crises apart better than volatility and correlation do? An exact result on what topology can see, a replication of Gidea &amp; Katz (2018) and two pre-registered tests.</p>
@@ -110,8 +110,8 @@
         <div class="label">replication · rise before Lehman of the landscape norms (theirs 1.00) and of volatility alone</div>
       </div>
       <div class="result-metric">
-        <div class="value">Running</div>
-        <div class="label">Study 2 · early warning, pre-registered on 2026-11-24</div>
+        <div class="value">p = 0.08</div>
+        <div class="label">Study 2 · early warning: no evidence that topology adds to the baselines; power 16 of 20</div>
       </div>
     </div>
 
@@ -143,10 +143,17 @@
     </ul>
 
     <h3 class="reveal results-subhead">Study 2 · early warning</h3>
-    <ul class="key-points reveal">
-      <li>Windows ending 1–60 trading days before the peak of nine S&amp;P 500 drawdowns (1998–2025), against calm windows.</li>
-      <li>Gidea &amp; Katz's topology against volatility and the correlation and covariance spectra; Monte Carlo test against 99 synthetic markets, with power measured first.</li>
-      <li><em>Calibration running; one run on market data follows.</em></li>
+    <div class="results-grid reveal" style="grid-template-columns: 1fr;">
+      <div class="result-figure">
+        <img src="../assets/results/05-early-warning.png" alt="Left: the test statistic on 99 null, 20 heavy-tailed and 20 tails-only synthetic markets, and its value on market data. Right: ROC-AUC of the baselines, with and without topology, per held-out drawdown, against the range of the synthetic markets" />
+        <div class="caption"><strong>Fig 4 · Study 2.</strong> Left: the test on synthetic markets, then its single run on the market. Right: ROC-AUC per held-out drawdown, against the range of the synthetic markets.</div>
+      </div>
+    </div>
+    <ul class="key-points reveal" style="margin-top: 22px;">
+      <li>Windows ending 1–60 trading days before the peak of nine S&amp;P 500 drawdowns (1998–2025), against calm windows; Gidea &amp; Katz's topology against volatility and the correlation and covariance spectra.</li>
+      <li><strong>Power first:</strong> on synthetic markets the test detects heavy-tailed pre-peak days in 16 of 20 (4 needed).</li>
+      <li><strong>Market data, run once:</strong> no evidence (Monte Carlo p = 0.08); the gain in ROC-AUC beats the spread over seeds in none of the nine episodes.</li>
+      <li><strong>A different question:</strong> the baselines rank the windows before a peak below calm ones (ROC-AUC 0.29, against 0.56–0.83 on the synthetic markets), so the power measured there says little about the market.</li>
     </ul>
   </div>
 </section>
@@ -171,7 +178,7 @@
       <a href="https://github.com/crozol/05-tda-finance#3--what-topology-can-see" target="_blank" rel="noopener"><span>Theory</span>Proposition, proof and surrogate check</a>
       <a href="https://github.com/crozol/05-tda-finance#4--study-1--crisis-detection" target="_blank" rel="noopener"><span>Study 1</span>Design, calibration, result, diagnostics</a>
       <a href="https://github.com/crozol/05-tda-finance#5--replication-of-gidea--katz-2018" target="_blank" rel="noopener"><span>Replication</span>Gidea &amp; Katz on 1992–2016</a>
-      <a href="https://github.com/crozol/05-tda-finance#6--study-2--early-warning" target="_blank" rel="noopener"><span>Study 2</span>Early warning, pre-registered</a>
+      <a href="https://github.com/crozol/05-tda-finance#6--study-2--early-warning" target="_blank" rel="noopener"><span>Study 2</span>Early warning: calibration and result</a>
       <a href="https://github.com/crozol/05-tda-finance/blob/main/docs/analysis-plan.md" target="_blank" rel="noopener"><span>Plans</span>Amendments, all tables, record</a>
     </div>
   </div>

@@ -154,6 +154,7 @@
       <li><strong>Power first:</strong> on synthetic markets the test detects heavy-tailed pre-peak days in 16 of 20 (4 needed).</li>
       <li><strong>Market data, run once:</strong> no evidence (Monte Carlo p = 0.08); the gain in ROC-AUC beats the spread over seeds in none of the nine episodes.</li>
       <li><strong>A different question:</strong> the baselines rank the windows before a peak below calm ones (ROC-AUC 0.29, against 0.56–0.83 on the synthetic markets), so the power measured there says little about the market.</li>
+      <li><strong>Why the baselines point the wrong way:</strong> two hypotheses, declared before they were computed. A long rebound after each trough: the rebound windows are the most volatile negatives, but leaving them out of training does not fix the ranking. A shift of volatility between eras: wrong. Before these nine peaks the market was not consistently calmer or more agitated than in its calm windows.</li>
     </ul>
   </div>
 </section>

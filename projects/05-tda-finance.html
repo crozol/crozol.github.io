@@ -155,6 +155,7 @@
       <li><strong>Market data, run once:</strong> no evidence (Monte Carlo p = 0.08); the gain in ROC-AUC beats the spread over seeds in none of the nine episodes.</li>
       <li><strong>A different question:</strong> the baselines rank the windows before a peak below calm ones (ROC-AUC 0.29, against 0.56–0.83 on the synthetic markets), so the power measured there says little about the market.</li>
       <li><strong>Why the baselines point the wrong way:</strong> two hypotheses, declared before they were computed. A long rebound after each trough: the rebound windows are the most volatile negatives, but leaving them out of training does not fix the ranking. A shift of volatility between eras: wrong. Before these nine peaks the market was not consistently calmer or more agitated than in its calm windows.</li>
+      <li><strong>A null built from the market:</strong> shifting the topology in time against the labels gives a larger gain than the market's in 96 of 99 shifts (p = 0.97): out of alignment, topology helps more than aligned.</li>
     </ul>
   </div>
 </section>

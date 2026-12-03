@@ -85,11 +85,11 @@
       <div class="analysis-callout reveal" style="margin-top: 0;">
         <h4>Proposition</h4>
         <p>For Gaussian days, a window standardised per asset satisfies \(ZZ^\top = n\,V\,\mathrm{diag}(\hat\lambda)\,V^\top\), with \(\hat\lambda\) its sample correlation spectrum and \(V\) a uniformly random frame independent of it.</p>
-        <p><strong>So:</strong> given the spectrum, the topology is noise. It can add to volatility and correlation only through heavy tails or a regime change inside the window.</p>
+        <p><strong>So:</strong> given the spectrum, the topology is noise. It can add to volatility and correlation only when the days of a window do not share a scale or a law: independent heavy-tailed days, or a regime change inside the window.</p>
       </div>
       <div class="result-figure reveal">
         <img src="../assets/results/05-spectrum-check.png" alt="Paired differences between windows and their spectral surrogates: centred at zero for Gaussian windows, shifted for heavy tails and regime changes" />
-        <div class="caption"><strong>Fig 2 · Spectral surrogates.</strong> Gaussian windows: no difference (p = 0.10–0.99). Heavy tails, regime change inside the window: p &lt; 10⁻²⁷.</div>
+        <div class="caption"><strong>Fig 2 · Spectral surrogates.</strong> Gaussian windows: no difference (p = 0.10–0.99). Heavy-tailed days, regime change inside the window: p &lt; 10⁻²⁷.</div>
       </div>
     </div>
   </div>
